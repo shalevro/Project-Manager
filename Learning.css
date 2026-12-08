@@ -1,0 +1,48 @@
+.project-card {
+    background-color: #ff5454;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    width: 255px;
+    min-height: 150px;
+    padding: 20px;
+    margin: 10px;
+
+    box-sizing: border-box;
+    border-radius: 12px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.project-card.completed {
+    background-color: #acf7a9;
+    color: black;
+}
+
+.project-card.hidden {
+    display: none;
+}
+
+.project-card h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.project-card p {
+    margin: 0;
+}
+
+.project-progress {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.project-status {
+    font-size: 14px;
+    font-weight: bold;
+}

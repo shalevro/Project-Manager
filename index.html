@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <script src="Learning.JS" defer></script>
+        <link rel="stylesheet" href="Learning.css">
+        <title>Project Manager</title>
+
+    </head>
+    <body>
+        <header>
+            <h1>Project Manager</h1>
+        </header>
+
+        <form id="update-project-form">
+            <fieldset>
+                <legend>Edit project progress</legend>
+                <label for="projects-select">choose project</label>
+                <select id="projects-select" name="projects-select">
+                    <option value="HTML Practice">HTML Practice</option>
+                    <option value="Winter Journey" selected>Winter Journey</option>
+                    <option value="Personal Website">Personal Website</option>
+                </select>
+                <p>
+                    <label for="progress">Change Progress</label>
+                    <input type="number" name="progress" id="progress" min="0" max="100" step="1" required>
+                </p>
+                <button type="submit">Save</button>
+            </fieldset>
+        </form>
+        <p id="save-status" role="status"></p>
+        
+        <div id="projects"></div>
+    </body>
+</html>
